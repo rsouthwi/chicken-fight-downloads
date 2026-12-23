@@ -7,9 +7,9 @@ A chicken battles a worm. This is the home of the desktop versions of the [Chick
 | Computer | Where to get it |
 |---|---|
 | Windows 10 or 11 | [Microsoft Store](https://apps.microsoft.com/detail/9n7p8vn6cs9l) |
-| Mac (macOS 11 or later) | [Download](https://github.com/rsouthwi/chicken-fight-downloads/releases/download/two-thousand-v1.0.2/Chicken-Fight-2000-1.0.2-mac.dmg) |
-| Linux: Ubuntu 24.04, Debian 13 and later | [.deb](https://github.com/rsouthwi/chicken-fight-downloads/releases/download/two-thousand-v1.0.2/Chicken-Fight-2000-1.0.2-linux-x64.deb) |
-| Linux: most others from 2024 on | [AppImage](https://github.com/rsouthwi/chicken-fight-downloads/releases/download/two-thousand-v1.0.2/Chicken-Fight-2000-1.0.2-linux-x64.AppImage) |
+| Mac (macOS 11 or later) | [Download](https://github.com/rsouthwi/chicken-fight-downloads/releases/download/two-thousand-v1.1.1/Chicken-Fight-2000-1.1.1-mac.dmg) |
+| Linux: Ubuntu 24.04, Debian 13 and later | [.deb](https://github.com/rsouthwi/chicken-fight-downloads/releases/download/two-thousand-v1.1.1/Chicken-Fight-2000-1.1.1-linux-x64.deb) |
+| Linux: most others from 2024 on | [AppImage](https://github.com/rsouthwi/chicken-fight-downloads/releases/download/two-thousand-v1.1.1/Chicken-Fight-2000-1.1.1-linux-x64.AppImage) |
 
 You can also [play it in your browser](https://chickenfight.games/two-thousand/). The [Releases](https://github.com/rsouthwi/chicken-fight-downloads/releases) page has install steps, checksums and older versions. The Linux files need a 64-bit Intel or AMD computer.
 
